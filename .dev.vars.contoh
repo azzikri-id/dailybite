@@ -1,0 +1,4 @@
+# Untuk mencoba di laptop (npx wrangler pages dev): salin file ini jadi .dev.vars, lalu isi nilainya sendiri.
+# .dev.vars tidak boleh dibagikan atau diunggah ke mana pun.
+SUPABASE_SECRET_KEY=
+MIDTRANS_SERVER_KEY=

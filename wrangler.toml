@@ -1,0 +1,14 @@
+# Cloudflare Pages: situs statis dari publik/, fungsi /api/* dari functions/
+name = "dailybite"
+pages_build_output_dir = "publik"
+compatibility_date = "2026-12-01"
+
+[vars]
+SUPABASE_URL = "https://ojskiafazxkmimtfepdq.supabase.co"
+# Tombol "Bayar (demo)": menandai pesanan lunas tanpa uang, untuk mencoba web sebelum Midtrans disetel.
+# Ganti jadi "0" lalu deploy ulang sebelum web dipakai pelanggan sungguhan.
+DEMO_BAYAR = "1"
+
+# Dua kunci rahasia TIDAK ditulis di sini. Isi lewat dashboard Cloudflare (Settings > Variables and Secrets, tipe Secret)
+# atau:  npx wrangler pages secret put SUPABASE_SECRET_KEY
+#        npx wrangler pages secret put MIDTRANS_SERVER_KEY
